@@ -18,7 +18,7 @@
 
 ## 🧠 Professional Summary
 
-I am **Ahmed Metwally**, a **Data Science and Artificial Intelligence** undergraduate at **Alexandria National University** (expected graduation **2027**), with hands-on experience across **Machine Learning**, **Deep Learning**, **Natural Language Processing (NLP)**, **Computer Vision**, and **Big Data Engineering**.
+I am **Ahmed Metwally**, a **Data Science and Artificial Intelligence** undergraduate at **Alexandria National University** , with hands-on experience across **Machine Learning**, **Deep Learning**, **Natural Language Processing (NLP)**, **Computer Vision**, and **Big Data Engineering**.
 
 My work spans building classification and predictive models, text-processing pipelines, face recognition and optimization algorithms, and interactive data applications. Alongside academic builds, I currently serve as **AI Team Head at IEEE Obour Student Branch**, with prior experience in startup co-founding, AI instruction, technical leadership, and team coordination, backed by technical training from **NTI**, **Huawei ETA**, **Creativa Hub**, **NVIDIA**, **Cisco**, and **ITI**.
 
