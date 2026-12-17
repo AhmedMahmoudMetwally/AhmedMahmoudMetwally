@@ -21,7 +21,7 @@
 
 I am **Ahmed Metwally**, a **Data Science and Artificial Intelligence** undergraduate at **Alexandria National University** , with hands-on experience across**AI** , **Machine Learning**, **Deep Learning**, **Natural Language Processing (NLP)**, **Computer Vision**, and **Big Data Engineering**.
 
-My work spans building classification and predictive models, text-processing pipelines, face recognition and optimization algorithms, and interactive data applications. Alongside academic builds, I currently serve as **AI Team Head at IEEE Obour Student Branch**, act as an **Ambassador for Tech Mastery** (since Nov 2026), and joined its **Accelerator** training program in the **Artificial Intelligence** track (Dec 2026), supported by prior leadership, startup co-founding, AI instruction, and technical training from **NTI**, **Huawei ETA**, **Creativa Hub**, **NVIDIA**, **Cisco**, and **ITI**.
+My work spans building classification and predictive models, text-processing pipelines, face recognition and optimization algorithms, and interactive data applications. Alongside academic builds, I currently serve as **AI Team Head at IEEE Obour Student Branch**, act as an **Ambassador for Tech Mastery** (since Nov 2026), and joined its **Accelerator** training program in the **Artificial Intelligence** track starting **Dec 10, 2026**, supported by prior leadership, startup co-founding, AI instruction, and technical training from **NTI**, **Huawei ETA**, **Creativa Hub**, **NVIDIA**, **Cisco**, and **ITI**.
 
 > *"Turning data, algorithms, and engineering discipline into practical, intelligent solutions."*
 
@@ -33,7 +33,7 @@ My work spans building classification and predictive models, text-processing pip
 | :--- | :--- |
 | 🎓 **Education** | B.Sc. in **Data Science & Artificial Intelligence** — Alexandria National University (**2023 – 2027**) |
 | 👨‍💼 **Current Leadership** | **AI Team Head — IEEE Obour** (Oct 2026 – Present): Leading the AI team and technical initiatives |
-| 🚀 **Ambassador & Training** | **Ambassador — Tech Mastery** (~1 month / since Nov 2026) & **Accelerator Program — AI Track** (joined ~7 days ago / Dec 2026) |
+| 🚀 **Ambassador & Training** | **Ambassador — Tech Mastery** (~1 month / since Nov 2026) & **Accelerator Program — AI Track** (Started **Dec 10, 2026**) |
 | 🌐 **Community & Events** | **Ambassador — Tech Zone Community** (Sep 2025 – Nov 2026; Follow-up & Support Sep–Oct 2025) |
 | 🏛️ **Student Activities** | **IDEA Student Family (Student Union, 2023–2025)** — Public Relations & Event Organizer; **Egypt Defense Youth** Volunteer & Event Organizer (Mar–Aug 2025) |
 | 🌍 **Languages** | **Arabic** (Native) • **English** (Intermediate — B1–B2) |
@@ -135,7 +135,7 @@ My work spans building classification and predictive models, text-processing pip
 
 | Certification / Program | Provider | Timeline |
 | :--- | :--- | :--- |
-| **Accelerator Program — AI Track** | Tech Mastery | Dec 2026 (Joined ~7 days ago) |
+| **Accelerator Program — AI Track** | Tech Mastery | Started **Dec 10, 2026** |
 | **Big Data Associate** | NTI — Huawei Egyptian Talents Academy (ETA) | Aug 2026 |
 | **Deep Learning for Computer Vision** | National Telecommunications Institute (NTI) | Oct – Dec 2025 |
 | **Big Data Engineering** | Creativa Hub Alexandria | Aug – Sep 2025 |
