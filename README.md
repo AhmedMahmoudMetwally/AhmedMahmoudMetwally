@@ -1,241 +1,158 @@
-<!-- ==================== ANIMATED WAVE HEADER ==================== -->
-<p align="center">
-<!-- ==================== ANIMATED WAVE HEADER ==================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,50:0f294a,100:0284c7&height=215&section=header&text=Ahmed%20Mahmoud%20Mohamed&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Data%20Science%20%26%20AI%20Student%20%7C%20Alexandria%20National%20University&descAlignY=60&descSize=17" width="100%" />
-</p>
-
-<!-- ==================== DYNAMIC TYPING SHOWCASE ==================== -->
-<p align="center">
-  <a href="https://github.com/AhmedMahmoudMetwally">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=46&lines=Hi+%F0%9F%91%8B+I%27m+Ahmed+Mahmoud+Mohamed;Data+Science+%26+AI+%40+Alexandria+National+University;Building+Intelligent+Systems+%26+Data-Driven+Solutions+%F0%9F%9A%80;NTI+%26+Huawei+Certified+Learner+%7C+Since+2023+%E2%9C%A8" alt="Animated Typing Banner" />
-  </a>
-</p>
-
-<!-- ==================== QUICK METRICS BADGES ==================== -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Member%20Since-2023-0284c7?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Public%20Repos-13-0ea5e9?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Stars-10%20%E2%AD%90-f59e0b?style=for-the-badge&logo=star&logoColor=white" />
-  <img src="https://img.shields.io/badge/Followers-14-6366f1?style=for-the-badge&logo=users&logoColor=white" />
-</p>
-
----
-
-### 🧠 About Me
-
-<img align="right" width="240" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWp6c3R4bmx2dG9uM2x4bmx2dG9uM2x4bmx2dG9uM2x4bmx2/L1R1r61sfspn322y6S/giphy.gif" alt="Developer Animation" />
-
-I'm **Ahmed Mahmoud Mohamed**, a **Data Science & Artificial Intelligence** student at the **Faculty of Computing and Data Sciences, Alexandria National University**, Egypt 🇪🇬.
-
-Since joining GitHub in **2023**, I've focused on turning raw, messy data into intelligent systems, clear analytical insights, and practical applications across **Machine Learning**, **AI Algorithms**, **Databases**, and **Cloud Computing**.
-
-- 🎓 **Academic Track:** Data Science, AI & Intelligent Systems (Class of 2027)
-- 📜 **Technical Training:** Certified training experience with **NTI** and **Huawei**
-- 🏆 **Community & Innovation:** Active in hackathons, tech summits, AI workshops, and collaborative builds
-- 💡 **Design & Engineering Mindset:** Clean architecture, reproducible code, and intuitive interfaces
-- 💬 *“For me, data isn’t just numbers — it’s stories waiting to be told.”*
-
-<br clear="right"/>
-
----
-
-### 🚀 Core Focus Areas
-
-| Pillar | What I Build & Explore | Key Technologies |
-| :--- | :--- | :--- |
-| 📊 **Data Analytics & BI** | Data cleaning, exploratory analysis, statistical trends, and interactive dashboards | `Python`, `SQL`, `Power BI`, `Plotly`, `Matplotlib`, `Seaborn` |
-| 🤖 **Machine Learning & AI** | Predictive modeling, classification, regression, NLP, and intelligent decision systems | `Scikit-learn`, `PyTorch`, `TensorFlow`, `XGBoost` |
-| 🧠 **Search & Optimization** | Metaheuristics, constraint scheduling, and adversarial game search algorithms | `Genetic Algorithms`, `Minimax`, `Alpha-Beta Pruning` |
-| ☁️ **Cloud & Deployment** | Scalable workflows, cloud environments, and interactive web demos | `AWS`, `Huawei Cloud`, `Streamlit`, `Gradio`, `Linux` |
-
----
-
-### 🛠️ Tech Stack & Toolkit
-
+<!-- ==================== ANIMATED TYPING HERO ==================== -->
 <div align="center">
 
-#### 💻 Languages & Databases
-<img src="https://skillicons.dev/icons?i=python,java,cpp,r,mysql,html,css,js,react&theme=dark" />
+<a href="https://github.com/AhmedMahmoudMetwally">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=820&height=52&lines=AHMED+METWALLY+%7C+Data+Science+%26+AI+Undergraduate;Machine+Learning+%7C+Computer+Vision+%7C+NLP+%7C+Big+Data;AI+Team+Head+%40+IEEE+Obour+%7C+Since+2023" alt="Ahmed Metwally Animated Title" />
+</a>
 
-#### 🧠 AI, Data Science & Visualization
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,powerbi,plotly&theme=dark" />
 <br/>
-<img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Seaborn-268BD2?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/XGBoost-EB4B26?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/NLP-0F766E?style=flat-square&logo=python&logoColor=white" />
 
-#### ☁️ Cloud, OS & Developer Tools
-<img src="https://skillicons.dev/icons?i=aws,linux,git,github&theme=dark" />
-<br/>
-<img src="https://img.shields.io/badge/Huawei%20Cloud-CF0A2C?style=flat-square&logo=huawei&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Member%20Since-2023-0284c7?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/Class%20Of-2027-0ea5e9?style=for-the-badge&logo=academiccap&logoColor=white" />
+<img src="https://img.shields.io/badge/Role-AI%20Team%20Head%20%40%20IEEE%20Obour-6366f1?style=for-the-badge&logo=ieee&logoColor=white" />
+<img src="https://img.shields.io/badge/Location-Kafr%20El--Sheikh%2C%20Egypt-10b981?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
 </div>
 
 ---
 
-### 📂 Featured Projects
+## 🧠 Professional Summary
 
-| Project | Summary & Highlights | Repository |
-| :--- | :--- | :---: |
-| 🧮 **Exam Scheduling System** | Optimization engine using **Genetic Algorithms** to reduce exam clashes and balance scheduling constraints fairly. | [![Repo](https://img.shields.io/badge/GitHub-0284c7?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Exam-Scheduling-System) |
-| 🎮 **Connect 4 Game (AI Edition)** | Strategic AI opponent powered by **Minimax** with **Alpha-Beta Pruning** to evaluate optimal moves efficiently. | [![Repo](https://img.shields.io/badge/GitHub-4f46e5?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Connect-4-Game) |
-| 📊 **Video Games Sales Analysis** | End-to-end **Exploratory Data Analysis (EDA)** and regression modeling uncovering global sales drivers across platforms and regions. | [![Repo](https://img.shields.io/badge/GitHub-059669?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Video-games-sales-analysis) |
+I am **Ahmed Metwally**, a **Data Science and Artificial Intelligence** undergraduate at **Alexandria National University** (expected graduation **2027**), with hands-on experience across **Machine Learning**, **Deep Learning**, **Natural Language Processing (NLP)**, **Computer Vision**, and **Big Data Engineering**.
 
----
+My work spans building classification and predictive models, text-processing pipelines, face recognition and optimization algorithms, and interactive data applications. Alongside academic builds, I currently serve as **AI Team Head at IEEE Obour Student Branch**, with prior experience in startup co-founding, AI instruction, technical leadership, and team coordination, backed by technical training from **NTI**, **Huawei ETA**, **Creativa Hub**, **NVIDIA**, **Cisco**, and **ITI**.
 
-### 🌟 Highlights & Milestones
-
-- **14+ Projects & Experiments** spanning Data Science, AI algorithms, relational databases, and interactive apps
-- **Cloud & Industry Exposure** through hands-on learning with **AWS**, **Huawei Cloud**, **NTI**, and **Huawei** programs
-- **Collaborative & Community Spirit** across university teams, AI workshops, hackathons, and tech summits
-- **Clean & Structured Execution** focusing on readable code, clear documentation, and practical problem-solving
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20%26%20AI-0284c7?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloud%20%26%20ML%20Apps-ea580c?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Optimization%20%26%20Search-4f46e5?style=for-the-badge&logo=academia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Analytics%20%26%20Viz-0d9488?style=for-the-badge&logo=plotly&logoColor=white" />
-</p>
+> *"Turning data, algorithms, and engineering discipline into practical, intelligent solutions."*
 
 ---
 
-### 🌐 Connect With Me
+## 🎯 Career Snapshot & Leadership
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahmed-mahmoud-metwally-3b05912a1">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:ahmdmhmedmhmd820@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/AhmedMahmoudMetwally">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<!-- ==================== ANIMATED WAVE FOOTER ==================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:0f294a,100:090d16&height=115&section=footer&text=Keep%20learning%2C%20keep%20building%2C%20stay%20curious!&fontSize=15&fontColor=e2e8f0&fontAlignY=72" width="100%" />
-</p>type=waving&color=0:090d16,50:0f294a,100:0284c7&height=215&section=header&text=Ahmed%20Mahmoud%20Mohamed&fontSize=38&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Data%20Science%20%26%20AI%20Student%20%7C%20Alexandria%20National%20University&descAlignY=60&descSize=17" width="100%" />
-</p>
-
-<!-- ==================== DYNAMIC TYPING SHOWCASE ==================== -->
-<p align="center">
-  <a href="https://github.com/AhmedMahmoudMetwally">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2600&pause=850&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=46&lines=Hi+%F0%9F%91%8B+I%27m+Ahmed+Mahmoud+Mohamed;Data+Science+%26+AI+%40+Alexandria+National+University;Building+Intelligent+Systems+%26+Data-Driven+Solutions+%F0%9F%9A%80;NTI+%26+Huawei+Certified+Learner+%7C+Since+2023+%E2%9C%A8" alt="Animated Typing Banner" />
-  </a>
-</p>
-
-<!-- ==================== QUICK METRICS BADGES ==================== -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Member%20Since-2023-0284c7?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Public%20Repos-13-0ea5e9?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Stars-10%20%E2%AD%90-f59e0b?style=for-the-badge&logo=star&logoColor=white" />
-  <img src="https://img.shields.io/badge/Followers-14-6366f1?style=for-the-badge&logo=users&logoColor=white" />
-</p>
+| Dimension | Highlights |
+| :--- | :--- |
+| 🎓 **Education** | B.Sc. in **Data Science & Artificial Intelligence** — Alexandria National University (**2023 – 2027**) |
+| 👨‍💼 **Current Leadership** | **AI Team Head — IEEE Obour** (Oct 2026 – Present): Leading the AI team and technical initiatives |
+| 🌐 **Community & Events** | **Ambassador — Tech Zone Community** (Sep 2025 – Nov 2026; Follow-up & Support Sep–Oct 2025) |
+| 🏛️ **Student Activities** | **IDEA Student Family (Student Union, 2023–2025)** — Public Relations & Event Organizer; **Egypt Defense Youth** Volunteer & Event Organizer (Mar–Aug 2025) |
+| 🌍 **Languages** | **Arabic** (Native) • **English** (Intermediate — B1–B2) |
 
 ---
 
-### 🧠 About Me
+## 🛠️ Technical Skills & Stack
 
-<img align="right" width="240" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaWp6c3R4bmx2dG9uM2x4bmx2dG9uM2x4bmx2dG9uM2x4bmx2/L1R1r61sfspn322y6S/giphy.gif" alt="Developer Animation" />
+### 💻 Programming & Databases
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,r,mysql,git,github,vscode" />
+</p>
 
-I'm **Ahmed Mahmoud Mohamed**, a **Data Science & Artificial Intelligence** student at the **Faculty of Computing and Data Sciences, Alexandria National University**, Egypt 🇪🇬.
+### 🤖 AI, Machine Learning, Vision & NLP
+<p align="center">
+  <img src="https://img.shields.io/badge/Machine%20Learning-0284c7?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-4f46e5?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/Computer%20Vision-0ea5e9?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/Face%20Recognition-6366f1?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/NLP-0d9488?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Optimization%20Algorithms-7c3aed?style=for-the-badge&logo=python&logoColor=white" />
+</p>
 
-Since joining GitHub in **2023**, I've focused on turning raw, messy data into intelligent systems, clear analytical insights, and practical applications across **Machine Learning**, **AI Algorithms**, **Databases**, and **Cloud Computing**.
+### 📊 Data Science, Analytics & Visualization
+<p align="center">
+  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/EDA%20%26%20Statistical%20Analysis-0284c7?style=flat-square&logo=python&logoColor=white" />
+</p>
 
-- 🎓 **Academic Track:** Data Science, AI & Intelligent Systems (Class of 2027)
-- 📜 **Technical Training:** Certified training experience with **NTI** and **Huawei**
-- 🏆 **Community & Innovation:** Active in hackathons, tech summits, AI workshops, and collaborative builds
-- 💡 **Design & Engineering Mindset:** Clean architecture, reproducible code, and intuitive interfaces
-- 💬 *“For me, data isn’t just numbers — it’s stories waiting to be told.”*
+### ☁️ Big Data, Cloud & Interactive Tools
+<p align="center">
+  <img src="https://img.shields.io/badge/Hadoop-FCB711?style=flat-square&logo=apachehadoop&logoColor=black" />
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
+  <img src="https://img.shields.io/badge/Cloud%20Computing-0ea5e9?style=flat-square&logo=icloud&logoColor=white" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" />
+</p>
 
-<br clear="right"/>
+<details>
+<summary><b>✨ Click to expand Core Strengths & Soft Skills</b></summary>
+<br/>
+
+- **Leadership & Team Management** • **Project Coordination** • **Mentoring & Knowledge Sharing**
+- **Critical Thinking** • **Problem-Solving** • **Decision-Making** • **Adaptability**
+- **Communication Skills** • **Presentation & Public Speaking** • **Team Collaboration** • **Time Management** • **Self-Learning**
+
+</details>
 
 ---
 
-### 🚀 Core Focus Areas
+## 📂 Selected Projects
 
-| Pillar | What I Build & Explore | Key Technologies |
+### 1. 🏠 Real Estate Price Prediction & Factor Analysis
+- Built an interactive **Streamlit** application supporting **four real estate datasets** and **six regression models**: **Linear Regression, Ridge, Lasso, Random Forest, Gradient Boosting, and SVR**.
+- Implemented model evaluation, cross-validation, feature importance analysis, and statistical factor analysis using **KMO**, **Bartlett's test**, and **Varimax rotation**.
+
+### 2. 👥 Employee Churn Prediction
+- Built classification models using **Decision Tree** and **Random Forest** to predict employee attrition from organizational and behavioral features.
+- Executed preprocessing, hyperparameter tuning, and evaluation to flag high-risk attrition patterns early.
+
+### 3. 🧩 Customer Personality Analysis
+- Applied customer segmentation using **Hierarchical Clustering**, **K-Medoids**, and **Fuzzy Clustering**.
+- Used **Genetic Algorithms** to optimize cluster count and evaluated segmentation quality via **Silhouette Score**.
+
+### 4. 🧑‍💻 Face Recognition System — Computer Vision
+- Built an interactive face recognition application on the **ORL dataset** using **PCA**, **LDA**, and **K-NN** for dimensionality reduction and classification.
+- Added visual diagnostics including **confusion matrices** and cross-model comparisons.
+
+### 5. 📧 Spam Email Classification — NLP
+- Developed an interactive spam detection app with **TF-IDF** and **Multinomial Naive Bayes**.
+- Included text visualization, probability-based predictions, evaluation metrics, and an **active learning** loop for user feedback.
+
+### 6. 📅 Exam Scheduling Optimization System
+- Designed a university exam scheduling system using **Genetic Algorithms (DEAP)** to minimize student conflicts and maximize classroom utilization.
+- Added schedule visualization, resource allocation, and **CSV export** in **Streamlit**.
+
+### 7. 🎮 AI Games — Sudoku & Connect Four
+- Implemented search and constraint-solving algorithms: **AC-3** and **Backtracking** for **Sudoku**, and **Minimax with Alpha-Beta Pruning** for **Connect Four**.
+
+### 8. 📈 Video Game Sales Analysis & Prediction
+- Conducted **EDA** and regression modeling (**Linear, Ridge, and Lasso Regression**) to predict global video game sales.
+- Covered data preprocessing, feature engineering, cross-validation, and regression diagnostics.
+
+---
+
+## 📜 Certifications & Technical Training
+
+| Certification / Program | Provider | Timeline |
 | :--- | :--- | :--- |
-| 📊 **Data Analytics & BI** | Data cleaning, exploratory analysis, statistical trends, and interactive dashboards | `Python`, `SQL`, `Power BI`, `Plotly`, `Matplotlib`, `Seaborn` |
-| 🤖 **Machine Learning & AI** | Predictive modeling, classification, regression, NLP, and intelligent decision systems | `Scikit-learn`, `PyTorch`, `TensorFlow`, `XGBoost` |
-| 🧠 **Search & Optimization** | Metaheuristics, constraint scheduling, and adversarial game search algorithms | `Genetic Algorithms`, `Minimax`, `Alpha-Beta Pruning` |
-| ☁️ **Cloud & Deployment** | Scalable workflows, cloud environments, and interactive web demos | `AWS`, `Huawei Cloud`, `Streamlit`, `Gradio`, `Linux` |
+| **Big Data Associate** | NTI — Huawei Egyptian Talents Academy (ETA) | Aug 2026 |
+| **Deep Learning for Computer Vision** | National Telecommunications Institute (NTI) | Oct – Dec 2025 |
+| **Big Data Engineering** | Creativa Hub Alexandria | Aug – Sep 2025 |
+| **Getting Started with Deep Learning** | NVIDIA | Aug 2025 |
+| **Machine Learning** | National Telecommunications Institute (NTI) | Jun – Aug 2025 |
+| **Cloud Computing** | National Telecommunications Institute (NTI) | Jun – Jul 2025 |
+| **AI and Machine Learning Foundations / Cloud Essentials / SprintUp** | NTI | Jul 2025 |
+| **Python Essentials 1** | Cisco | 2025 |
+| **Python Programming Basics** | ITI (Mahara-Tech) | Sep 2024 |
+| **AI for Everyone (AI4E)** | ITI (Mahara-Tech) | Sep 2024 |
+| **Database Fundamentals** | ITI (Mahara-Tech) | Jun 2024 |
 
 ---
 
-### 🛠️ Tech Stack & Toolkit
-
-<div align="center">
-
-#### 💻 Languages & Databases
-<img src="https://skillicons.dev/icons?i=python,java,cpp,r,mysql,html,css,js,react&theme=dark" />
-
-#### 🧠 AI, Data Science & Visualization
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,powerbi,plotly&theme=dark" />
-<br/>
-<img src="https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Seaborn-268BD2?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/XGBoost-EB4B26?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/NLP-0F766E?style=flat-square&logo=python&logoColor=white" />
-
-#### ☁️ Cloud, OS & Developer Tools
-<img src="https://skillicons.dev/icons?i=aws,linux,git,github&theme=dark" />
-<br/>
-<img src="https://img.shields.io/badge/Huawei%20Cloud-CF0A2C?style=flat-square&logo=huawei&logoColor=white" />
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" />
-<img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=python&logoColor=white" />
-
-</div>
-
----
-
-### 📂 Featured Projects
-
-| Project | Summary & Highlights | Repository |
-| :--- | :--- | :---: |
-| 🧮 **Exam Scheduling System** | Optimization engine using **Genetic Algorithms** to reduce exam clashes and balance scheduling constraints fairly. | [![Repo](https://img.shields.io/badge/GitHub-0284c7?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Exam-Scheduling-System) |
-| 🎮 **Connect 4 Game (AI Edition)** | Strategic AI opponent powered by **Minimax** with **Alpha-Beta Pruning** to evaluate optimal moves efficiently. | [![Repo](https://img.shields.io/badge/GitHub-4f46e5?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Connect-4-Game) |
-| 📊 **Video Games Sales Analysis** | End-to-end **Exploratory Data Analysis (EDA)** and regression modeling uncovering global sales drivers across platforms and regions. | [![Repo](https://img.shields.io/badge/GitHub-059669?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Video-games-sales-analysis) |
-
----
-
-### 🌟 Highlights & Milestones
-
-- **14+ Projects & Experiments** spanning Data Science, AI algorithms, relational databases, and interactive apps
-- **Cloud & Industry Exposure** through hands-on learning with **AWS**, **Huawei Cloud**, **NTI**, and **Huawei** programs
-- **Collaborative & Community Spirit** across university teams, AI workshops, hackathons, and tech summits
-- **Clean & Structured Execution** focusing on readable code, clear documentation, and practical problem-solving
+## 🌐 Connect With Me
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20%26%20AI-0284c7?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloud%20%26%20ML%20Apps-ea580c?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Optimization%20%26%20Search-4f46e5?style=for-the-badge&logo=academia&logoColor=white" />
-  <img src="https://img.shields.io/badge/Analytics%20%26%20Viz-0d9488?style=for-the-badge&logo=plotly&logoColor=white" />
-</p>
-
----
-
-### 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahmed-mahmoud-metwally-3b05912a1">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <a href="https://www.linkedin.com/in/ahmed-mahmoud-m-3b05912a1">
+    <img src="https://img.shields.io/badge/LinkedIn-Ahmed%20Metwally-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:ahmdmhmedmhmd820@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-ahmdmhmedmhmd820%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
   <a href="https://github.com/AhmedMahmoudMetwally">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-AhmedMahmoudMetwally-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
-<!-- ==================== ANIMATED WAVE FOOTER ==================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:0f294a,100:090d16&height=115&section=footer&text=Keep%20learning%2C%20keep%20building%2C%20stay%20curious!&fontSize=15&fontColor=e2e8f0&fontAlignY=72" width="100%" />
+  <b>Keep learning, keep building, and stay curious.</b>
 </p>
