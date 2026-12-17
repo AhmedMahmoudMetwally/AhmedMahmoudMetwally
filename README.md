@@ -17,7 +17,7 @@
 
 ---
 
-## 🧠 Professional Summary
+## 🧠  Summary
 
 I am **Ahmed Metwally**, a **Data Science and Artificial Intelligence** undergraduate at **Alexandria National University** , with hands-on experience across**AI** , **Machine Learning**, **Deep Learning**, **Natural Language Processing (NLP)**, **Computer Vision**, and **Big Data Engineering**.
 
