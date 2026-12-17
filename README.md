@@ -5,6 +5,7 @@
 
 <!-- Single-line Smooth Typing Animation (No clipping) -->
 <p align="center">
+  
   <a href="https://github.com/AhmedMahmoudMetwally">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=0EA5E9&center=true&vCenter=true&repeat=true&width=680&height=45&lines=Hi%2C+I'm+Ahmed+Mahmoud+Mohamed+%F0%9F%91%8B;Data+Science+%26+AI+%40+Alexandria+National+University;Turning+Data+Into+Actionable+Insights+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
