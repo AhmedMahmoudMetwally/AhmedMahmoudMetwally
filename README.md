@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="https://github.com/AhmedMahmoudMetwally">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=820&height=52&lines=AHMED+METWALLY+%7C+Data+Science+%26+AI+Undergraduate;Machine+Learning+%7C+Computer+Vision+%7C+NLP+%7C+Big+Data;AI+Team+Leader+%40+IEEE+Obour" alt="Ahmed Metwally Animated Title" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=820&height=52&lines=AHMED+METWALLY+%7C+Data+Science+%26+AI+Undergraduate;Machine+Learning+%7C+Computer+Vision+%7C+NLP+%7C+Big+Data;AI+Team+Leader+%40+IEEE+Obour+%7C+Tech+Mastery+Ambassador" alt="Ahmed Mahmoud Metwally Animated Title" />
 </a>
 
 <br/>
@@ -10,6 +10,7 @@
 <img src="https://img.shields.io/badge/Member%20Since-2023-0284c7?style=for-the-badge&logo=github&logoColor=white" />
 <img src="https://img.shields.io/badge/Class%20Of-2027-0ea5e9?style=for-the-badge&logo=academiccap&logoColor=white" />
 <img src="https://img.shields.io/badge/Role-AI%20Team%20Head%20%40%20IEEE%20Obour-6366f1?style=for-the-badge&logo=ieee&logoColor=white" />
+<img src="https://img.shields.io/badge/Ambassador-Tech%20Mastery-0d9488?style=for-the-badge&logo=sparkles&logoColor=white" />
 <img src="https://img.shields.io/badge/Location-Kafr%20El--Sheikh%2C%20Egypt-10b981?style=for-the-badge&logo=googlemaps&logoColor=white" />
 
 </div>
@@ -18,9 +19,9 @@
 
 ## 🧠 Professional Summary
 
-I am **Ahmed Metwally**, a **Data Science and Artificial Intelligence** undergraduate at **Alexandria National University** , with hands-on experience across **Machine Learning**, **Deep Learning**, **Natural Language Processing (NLP)**, **Computer Vision**, and **Big Data Engineering**.
+I am **Ahmed Metwally**, a **Data Science and Artificial Intelligence** undergraduate at **Alexandria National University** , with hands-on experience across**AI** , **Machine Learning**, **Deep Learning**, **Natural Language Processing (NLP)**, **Computer Vision**, and **Big Data Engineering**.
 
-My work spans building classification and predictive models, text-processing pipelines, face recognition and optimization algorithms, and interactive data applications. Alongside academic builds, I currently serve as **AI Team Head at IEEE Obour Student Branch**, with prior experience in startup co-founding, AI instruction, technical leadership, and team coordination, backed by technical training from **NTI**, **Huawei ETA**, **Creativa Hub**, **NVIDIA**, **Cisco**, and **ITI**.
+My work spans building classification and predictive models, text-processing pipelines, face recognition and optimization algorithms, and interactive data applications. Alongside academic builds, I currently serve as **AI Team Head at IEEE Obour Student Branch**, act as an **Ambassador for Tech Mastery** (since Nov 2026), and joined its **Accelerator** training program in the **Artificial Intelligence** track (Dec 2026), supported by prior leadership, startup co-founding, AI instruction, and technical training from **NTI**, **Huawei ETA**, **Creativa Hub**, **NVIDIA**, **Cisco**, and **ITI**.
 
 > *"Turning data, algorithms, and engineering discipline into practical, intelligent solutions."*
 
@@ -32,6 +33,7 @@ My work spans building classification and predictive models, text-processing pip
 | :--- | :--- |
 | 🎓 **Education** | B.Sc. in **Data Science & Artificial Intelligence** — Alexandria National University (**2023 – 2027**) |
 | 👨‍💼 **Current Leadership** | **AI Team Head — IEEE Obour** (Oct 2026 – Present): Leading the AI team and technical initiatives |
+| 🚀 **Ambassador & Training** | **Ambassador — Tech Mastery** (~1 month / since Nov 2026) & **Accelerator Program — AI Track** (joined ~7 days ago / Dec 2026) |
 | 🌐 **Community & Events** | **Ambassador — Tech Zone Community** (Sep 2025 – Nov 2026; Follow-up & Support Sep–Oct 2025) |
 | 🏛️ **Student Activities** | **IDEA Student Family (Student Union, 2023–2025)** — Public Relations & Event Organizer; **Egypt Defense Youth** Volunteer & Event Organizer (Mar–Aug 2025) |
 | 🌍 **Languages** | **Arabic** (Native) • **English** (Intermediate — B1–B2) |
@@ -89,33 +91,41 @@ My work spans building classification and predictive models, text-processing pip
 ## 📂 Selected Projects
 
 ### 1. 🏠 Real Estate Price Prediction & Factor Analysis
+[![GitHub Repo](https://img.shields.io/badge/GitHub%20Repo-Real--Estate--Price--Prediction-0284c7?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Real-Estate-Price-Prediction)
 - Built an interactive **Streamlit** application supporting **four real estate datasets** and **six regression models**: **Linear Regression, Ridge, Lasso, Random Forest, Gradient Boosting, and SVR**.
 - Implemented model evaluation, cross-validation, feature importance analysis, and statistical factor analysis using **KMO**, **Bartlett's test**, and **Varimax rotation**.
 
 ### 2. 👥 Employee Churn Prediction
+[![GitHub Repo](https://img.shields.io/badge/GitHub%20Repo-Employee--Churn--Prediction-4f46e5?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Employee-Churn-Prediction)
 - Built classification models using **Decision Tree** and **Random Forest** to predict employee attrition from organizational and behavioral features.
 - Executed preprocessing, hyperparameter tuning, and evaluation to flag high-risk attrition patterns early.
 
 ### 3. 🧩 Customer Personality Analysis
+[![GitHub Repo](https://img.shields.io/badge/GitHub%20Repo-Customer--Personality--Analysis-0d9488?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Customer-Personality-Analysis)
 - Applied customer segmentation using **Hierarchical Clustering**, **K-Medoids**, and **Fuzzy Clustering**.
 - Used **Genetic Algorithms** to optimize cluster count and evaluated segmentation quality via **Silhouette Score**.
 
 ### 4. 🧑‍💻 Face Recognition System — Computer Vision
+[![GitHub Repo](https://img.shields.io/badge/GitHub%20Repo-Face--Recognition--System-0ea5e9?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Face-Recognition-System)
 - Built an interactive face recognition application on the **ORL dataset** using **PCA**, **LDA**, and **K-NN** for dimensionality reduction and classification.
 - Added visual diagnostics including **confusion matrices** and cross-model comparisons.
 
 ### 5. 📧 Spam Email Classification — NLP
+[![GitHub Repo](https://img.shields.io/badge/GitHub%20Repo-Spam--Email--Classification-7c3aed?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Spam-Email-Classification)
 - Developed an interactive spam detection app with **TF-IDF** and **Multinomial Naive Bayes**.
 - Included text visualization, probability-based predictions, evaluation metrics, and an **active learning** loop for user feedback.
 
 ### 6. 📅 Exam Scheduling Optimization System
+[![GitHub Repo](https://img.shields.io/badge/GitHub%20Repo-Exam--Scheduling--System-2563eb?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Exam-Scheduling-System)
 - Designed a university exam scheduling system using **Genetic Algorithms (DEAP)** to minimize student conflicts and maximize classroom utilization.
 - Added schedule visualization, resource allocation, and **CSV export** in **Streamlit**.
 
 ### 7. 🎮 AI Games — Sudoku & Connect Four
+[![GitHub Repo](https://img.shields.io/badge/GitHub%20Repo-Connect--4--Game-dc2626?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Connect-4-Game)
 - Implemented search and constraint-solving algorithms: **AC-3** and **Backtracking** for **Sudoku**, and **Minimax with Alpha-Beta Pruning** for **Connect Four**.
 
 ### 8. 📈 Video Game Sales Analysis & Prediction
+[![GitHub Repo](https://img.shields.io/badge/GitHub%20Repo-Video--games--sales--analysis-059669?style=flat-square&logo=github&logoColor=white)](https://github.com/AhmedMahmoudMetwally/Video-games-sales-analysis)
 - Conducted **EDA** and regression modeling (**Linear, Ridge, and Lasso Regression**) to predict global video game sales.
 - Covered data preprocessing, feature engineering, cross-validation, and regression diagnostics.
 
@@ -125,6 +135,7 @@ My work spans building classification and predictive models, text-processing pip
 
 | Certification / Program | Provider | Timeline |
 | :--- | :--- | :--- |
+| **Accelerator Program — AI Track** | Tech Mastery | Dec 2026 (Joined ~7 days ago) |
 | **Big Data Associate** | NTI — Huawei Egyptian Talents Academy (ETA) | Aug 2026 |
 | **Deep Learning for Computer Vision** | National Telecommunications Institute (NTI) | Oct – Dec 2025 |
 | **Big Data Engineering** | Creativa Hub Alexandria | Aug – Sep 2025 |
