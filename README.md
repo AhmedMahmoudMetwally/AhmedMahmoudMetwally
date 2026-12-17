@@ -2,7 +2,7 @@
 <div align="center">
 
 <a href="https://github.com/AhmedMahmoudMetwally">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=820&height=52&lines=AHMED+Mahmoud+METWALLY+%7C+Data+Science+%26+AI+Undergraduate;Machine+Learning+%7C+Computer+Vision+%7C+NLP+%7C+Big+Data;AI+Team+Leader+%40+IEEE+Obour+%7C+Tech+Mastery+Ambassador" alt="AhmedMahmoudMetwally Animated Title" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&repeat=true&width=820&height=52&lines=AHMED+Mahmoud+METWALLY+%7C+Data+Science+%26+AI+Undergraduate;Machine+Learning+%7C+Computer+Vision+%7C+NLP+%7C+Big+Data;AI+Team+Leader+%40+IEEE+Obour+%7C+Tech+Mastery+Ambassador" alt= "AhmedMahmoud Animated Title" />
 </a>
 
 <br/>
